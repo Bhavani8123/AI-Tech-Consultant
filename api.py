@@ -7,6 +7,7 @@ import json
 import uuid
 import subprocess
 import sys
+from fastapi.responses import HTMLResponse
 
 from knowledge_brain import search_knowledge
 
@@ -14,6 +15,47 @@ app = FastAPI(
     title="AI Tech Consultant - Knowledge Brain",
     description="Knowledge Brain API with Human Escalation"
 )
+@app.get("/", response_class=HTMLResponse)
+def home():
+    return """
+    <html>
+        <head>
+            <title>AI Tech Consultant</title>
+            <style>
+                body {
+                    font-family: Arial;
+                    text-align: center;
+                    padding: 60px;
+                    background-color: #f4f7fb;
+                }
+                .container {
+                    background: white;
+                    padding: 35px;
+                    border-radius: 12px;
+                    max-width: 600px;
+                    margin: auto;
+                }
+                a {
+                    display: inline-block;
+                    padding: 12px 20px;
+                    background: #2563eb;
+                    color: white;
+                    text-decoration: none;
+                    border-radius: 6px;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>AI Tech Consultant</h1>
+                <h3>Knowledge Brain API</h3>
+                <p>Your AI Tech Consultant application is running successfully!</p>
+                <p>Status: Healthy</p>
+                <a href="/docs">Explore API Documentation</a>
+            </div>
+        </body>
+    </html>
+    """
 
 # File to store escalation records
 ESCALATION_FILE = Path("escalations.json")
