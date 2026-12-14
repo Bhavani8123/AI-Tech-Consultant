@@ -1,0 +1,23 @@
+{
+    "title": "API Reference - Website Settings | Brilliant Directories Documentation | BD Support",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000108661",
+    "headings": [
+        "API Reference - Website Settings",
+        "Website Settings",
+        "The Website Setting Object",
+        "Retrieve a Website Setting",
+        "Example Request",
+        "Example Response",
+        "Create a Website Setting",
+        "Required Fields",
+        "Example Request",
+        "Example Response",
+        "Update a Website Setting",
+        "Example Request",
+        "Example Response",
+        "Delete a Website Setting",
+        "Example Request",
+        "Example Response"
+    ],
+    "content": "Link: https://support.brilliantdirectories.com/support/solutions/articles/12000108661\n← Back to API Reference | Getting Started\nWebsite Settings is the key/value store behind the platform's site-wide configuration. Each record stores a single setting ( field ) along with its current value ( result ), grouped by a category and rendered in the admin UI according to field_type and display_name . This is what powers the admin panels under Settings → Advanced Settings and related configuration pages. Most integrations read these values; create/update/delete should be used with care because changing the wrong field can affect platform behavior.\nReturns a single website setting record by its id .\nCreates a new website setting record. The category , field , and result fields are required. The field must be unique across the table.\nUpdates an existing setting. The id is required in the request body. Only include the fields you want to change.\nDeletes a setting record. The id is required."
+}

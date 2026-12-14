@@ -1,0 +1,18 @@
+{
+    "created_at": "2026-12-14T16:51:15.504909",
+    "new_requirements": [
+        "We also need a wishlist feature.",
+        "Customers should be able to track their orders."
+    ],
+    "removed_requirements": [
+        "We also need an admin dashboard to manage products and orders."
+    ],
+    "unchanged_requirements": [
+        "The website should work on mobile devices."
+    ],
+    "original_estimated_hours": 80,
+    "added_hours": 20,
+    "removed_hours": 16,
+    "revised_estimated_hours": 84,
+    "approval_status": "approved"
+}

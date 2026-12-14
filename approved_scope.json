@@ -1,0 +1,54 @@
+{
+    "project_name": "Business Website Development",
+    "created_at": "2026-12-14T16:51:21.228888",
+    "requirements": [
+        {
+            "id": 1,
+            "requirement": "We want to build a website for our business.",
+            "feasibility": "Needs human technical review",
+            "estimated_hours": 10
+        },
+        {
+            "id": 2,
+            "requirement": "Users should be able to register and log in.",
+            "feasibility": "Related information found",
+            "estimated_hours": 8
+        },
+        {
+            "id": 3,
+            "requirement": "We need a product listing page with product images and descriptions.",
+            "feasibility": "Needs human technical review",
+            "estimated_hours": 10
+        },
+        {
+            "id": 4,
+            "requirement": "Customers should be able to add products to a shopping cart.",
+            "feasibility": "Needs human technical review",
+            "estimated_hours": 12
+        },
+        {
+            "id": 5,
+            "requirement": "We need an online payment option.",
+            "feasibility": "Needs human technical review",
+            "estimated_hours": 16
+        },
+        {
+            "id": 7,
+            "requirement": "The website should work on mobile devices.",
+            "feasibility": "Needs human technical review",
+            "estimated_hours": 8
+        },
+        {
+            "requirement": "We also need a wishlist feature.",
+            "feasibility": "Needs human technical review",
+            "estimated_hours": 10
+        },
+        {
+            "requirement": "Customers should be able to track their orders.",
+            "feasibility": "Needs human technical review",
+            "estimated_hours": 10
+        }
+    ],
+    "total_estimated_hours": 84,
+    "approval_status": "approved"
+}

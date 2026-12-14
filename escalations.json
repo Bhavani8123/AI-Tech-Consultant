@@ -1,0 +1,164 @@
+[
+    {
+        "id": "9fd93812-765f-4f8b-a7da-de36b720d302",
+        "question": "How can I create an online shopping store?",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "resolved",
+        "expert_answer": "Our support team can guide you through setting up your website and configuring the required features. Please contact our support team for assistance.",
+        "created_at": "2026-12-13T05:36:36.268936+00:00",
+        "resolved_at": "2026-12-13T05:47:36.902616+00:00"
+    },
+    {
+        "id": "9668c5ff-1e71-4408-8d6b-4e96ce6d0b06",
+        "question": "string",
+        "reason": "Insufficient information found",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-13T05:37:52.950020+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "29a02d00-1c07-4aae-bb28-a9ff20cf89ce",
+        "question": "I want to cancel my subscription and request a refund.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:07:13.323890+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "9090526f-cc30-4315-a2b7-a9402d632226",
+        "question": "We want to build a website for our business.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:10:03.913001+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "aa79df6a-6dba-410a-9639-f6137865d452",
+        "question": "We need a product listing page with product images and descriptions.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:10:03.945555+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "b4ceeab2-2810-48f3-ac2e-d5cacf78b734",
+        "question": "Customers should be able to add products to a shopping cart.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:10:03.970507+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "faed720c-d642-4d38-83cf-c2e36a415273",
+        "question": "We need an online payment option.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:10:04.007045+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "182b9ce9-3d83-4108-a369-ec2724d89779",
+        "question": "The website should work on mobile devices.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:10:04.037499+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "764cc77a-b06f-4438-8dc1-d2f39493bac4",
+        "question": "We want to build a website for our business.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:15:26.168457+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "428d85dd-7fcf-483d-87da-25a3cae62550",
+        "question": "We need a product listing page with product images and descriptions.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:15:26.204059+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "2195c1ac-8df8-4b6f-8f44-6314aaf94a53",
+        "question": "Customers should be able to add products to a shopping cart.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:15:26.233384+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "dcc1be8f-694d-4914-8f68-e8e3a04c32b0",
+        "question": "We need an online payment option.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:15:26.280637+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "250b61c4-736a-462d-9e2a-74ca79bd777d",
+        "question": "The website should work on mobile devices.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:15:26.335677+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "d955b7c6-7831-4b0c-92d3-7300f3595859",
+        "question": "We want to build a website for our business.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:21:15.262643+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "897dc517-113a-415f-bedd-3883660d6450",
+        "question": "We need a product listing page with product images and descriptions.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:21:15.314453+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "8cc31d42-0faa-45eb-bfe7-fbd6e2e454e9",
+        "question": "Customers should be able to add products to a shopping cart.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:21:15.392902+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "ed896d6b-9c6a-493f-b401-6c9a5a08af17",
+        "question": "We need an online payment option.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:21:15.423976+00:00",
+        "resolved_at": null
+    },
+    {
+        "id": "bb1ccf94-6bf9-4fef-ab80-7f4a64d9638b",
+        "question": "The website should work on mobile devices.",
+        "reason": "Insufficient relevant information in the knowledge base",
+        "status": "pending",
+        "expert_answer": null,
+        "created_at": "2026-12-14T11:21:15.492404+00:00",
+        "resolved_at": null
+    }
+]

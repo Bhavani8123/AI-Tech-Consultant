@@ -1,0 +1,50 @@
+[
+    {
+        "article_title": "Can I Send A Mass Email Campaign Using Brilliant Directories? | Brilliant Directories Documentation | BD Support",
+        "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558357-can-i-send-a-mass-email-campaign-using-brilliant-directories-",
+        "chunk_number": 1,
+        "text": "The built-in email system is designed for emailing active members who have requested to receive emails from the site. A common example would be sending a monthly newsletter to members who have opted in to receive updates. The email system also sends transactional emails, such as new member signup notifications, credit card update notices, lead emails, and other system-generated messages related to member activity. Sending mass unsolicited emails to Claim Listings or an imported contact list may be considered spam. This can violate email compliance laws, damage the sending reputation of your domain, and result in future emails being blocked or blacklisted. In some cases, sending spam messages can also negatively impact other sites on the same server and may lead to account restrictions or termination with Brilliant Directories."
+    },
+    {
+        "article_title": "Emails » Email Accounts | Brilliant Directories Documentation | BD Support",
+        "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+        "chunk_number": 1,
+        "text": "Email accounts (mailboxes) at the website's own domain, such as support@example.com , are created and managed in Settings > Domain Manager > Mailboxes . The Emails > Email Accounts menu item opens that tab directly. Email Accounts in the Emails menu (1) opens Domain Manager on the Mailboxes tab (2). On the Mailboxes tab, Add a mailbox creates a new mailbox with its password and storage limit. Each mailbox in the list offers Open webmail , Set up for the settings to enter in Outlook, Apple Mail, or a phone, and More for changing the password or storage limit or deleting the mailbox. The full steps are in Settings » Domain Manager » Mailboxes and Email Routing . Generic addresses such as info@ are more often treated as spam by receiving mail systems. Addresses such as support@ , admin@ , or contact@ are usually a better choice. The previous Manage"
+    },
+    {
+        "article_title": "Emails » Email Accounts | Brilliant Directories Documentation | BD Support",
+        "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558363-emails-email-accounts",
+        "chunk_number": 2,
+        "text": "such as info@ are more often treated as spam by receiving mail systems. Addresses such as support@ , admin@ , or contact@ are usually a better choice. The previous Manage Email Accounts page still opens in two cases: On a free directoryup.com address, Email Accounts shows the previous page with Connect Live Domain (1)."
+    },
+    {
+        "article_title": "Email Forwarders | Brilliant Directories Documentation | BD Support",
+        "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558373-email-forwarders",
+        "chunk_number": 1,
+        "text": "IMPORTANT: The Email Forwarders functionality has been removed from our implementation of cPanel as of June, 2024. Due to the way this functionality works in cPanel, it caused several issues for users. Some of these issue included: While email forwarders can no longer be added or modified, any existing email forwarders will remain in place. If an email forwarder needs to be removed from a site, please submit a ticket to our Support Team for assistance. The recommended alternative for using email forwarders is to use an email app that can send and receive emails from multiple email accounts in one place: Paid Google Workspace email accounts can connect to 3rd party email accounts to send and receive emails. For this, the MX record would need to be pointed to Google workspace, for more information: How To Change Email MX Records This is a free desktop email application from Mozilla,"
+    },
+    {
+        "article_title": "Email Forwarders | Brilliant Directories Documentation | BD Support",
+        "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558373-email-forwarders",
+        "chunk_number": 2,
+        "text": "this, the MX record would need to be pointed to Google workspace, for more information: How To Change Email MX Records This is a free desktop email application from Mozilla, the makers of the FireFox browser. Thunderbird offers an app for Windows, MacOS, and Linux operating systems. Apple includes a free email client that can connect to 3rd party email accounts for all of their devices and operating systems. Windows Mail and Microsoft Outlook - Microsoft includes the Windows Mail and Outlook for Windows applications for free on devices using Windows 10 or newer. Both of these applications can connect to 3rd party email accounts."
+    },
+    {
+        "article_title": "How To Add Your Social Media Profile Links To Your Brilliant Directories Website | Brilliant Directories Documentation | BD Support",
+        "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+        "chunk_number": 1,
+        "text": "The Social Media tab of the General Settings page holds the links to the website's own social media pages. Members and visitors can then reach every profile the website has, which links the website to its social media presence. Open it from Settings » General Settings , then click the Social Media tab. All the links are in its Brand Social Links section. The layout of the page and how changes are saved are explained in Settings » General Settings Tab . Paste the full link to each page, EG https://www.facebook.com/CompanyFacebook . When the link is typed without https:// , EG www.facebook.com/CompanyFacebook , it is added automatically. Leave a field empty for a social media site the website does not use. A link that is not a full web address is not saved, and a message under the field says what to fix: Each saved link shows as an icon"
+    },
+    {
+        "article_title": "How To Add Your Social Media Profile Links To Your Brilliant Directories Website | Brilliant Directories Documentation | BD Support",
+        "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+        "chunk_number": 2,
+        "text": "use. A link that is not a full web address is not saved, and a message under the field says what to fix: Each saved link shows as an icon in the footer of the website. In this example, Facebook, X and Instagram links are saved, next to the email icon:"
+    },
+    {
+        "article_title": "Import A Category Structure Via CSV File - Brilliant Directories | Brilliant Directories Documentation | BD Support",
+        "source_url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558401-how-to-import-categories-via-csv-file",
+        "chunk_number": 1,
+        "text": "To import a category structure via CSV file (useful for quickly importing large category structures), please follow the steps below for creating the file. This can be used to import up to 3 levels of categories: Top Level Categories, Sub Level Categories, and Sub-Sub Level Categories (for a total of three tiers ). 4. Fill out the spreadsheet with the categories by replacing the placeholders in the template. Navigate to Members >> Member Categories select Import Categories: The button will lead to a new page where it is possible to import the file: Find the Category Import template attached to this article. IMPORTANT NOTE: By default, all members can be listed in 1 Top Level / Main Category and multiple Sub Categories. However, there is a workaround : Workaround: Members Selecting Multiple Top-Level Categories"
+    }
+]

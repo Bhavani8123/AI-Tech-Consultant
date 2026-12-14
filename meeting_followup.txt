@@ -1,0 +1,4 @@
+Customer: We also need a wishlist feature.
+Customer: Customers should be able to track their orders.
+Customer: We no longer need the admin dashboard.
+Customer: The website must support mobile devices.

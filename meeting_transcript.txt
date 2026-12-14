@@ -1,0 +1,14 @@
+
+Customer: We want to build a website for our business.
+
+Customer: Users should be able to register and log in.
+
+Customer: We need a product listing page with product images and descriptions.
+
+Customer: Customers should be able to add products to a shopping cart.
+
+Customer: We need an online payment option.
+
+Customer: We also need an admin dashboard to manage products and orders.
+
+Customer: The website should work on mobile devices.
